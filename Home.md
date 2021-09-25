@@ -19,11 +19,11 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 1. 
     In general, it's a good idea to not name your components with the same name as built in classes in Javascript, so typically you should avoid naming things "Map", "Set", "Array", "WeakMap", "Date" etc. - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects, it will give you odd errors, and will make it so you have to alias your classes if you want to also use those things in your app. 
 
-1. Then we want to be using the open source fork of mapbox, so install:
+1. Then we want to be using the open source fork of mapbox, so follow the instructions here https://visgl.github.io/react-map-gl/docs/get-started/get-started and install:
     ```
     npm i maplibre-gl
     ```
-    Follow the instructions here. Note that i is just short for install, and if you ever used --save or -S in the past, you don't need that any longer since it's automatic. You do still need --save-dev or -D for dev dependencies. 
+    Note that i is just short for install, and if you ever used --save or -S in the past, you don't need that any longer since it's automatic. You do still need --save-dev or -D for dev dependencies. 
     For maplibre, we mainly need to follow those instructions, but unfortunately they aren't complete. The css import from mapbox has been renamed, so we have to use the new name not the old one, because the filename itself has changed. There is also an issue with mapbox/maplibre and transpilation which they note here:
     ---link----
     Annoyingly, those exact instructions didn't work for me. When using react, angular, vue, the clis are also using webpack under the hood, and one thing webpack does is transpilation (es6 - es5). However, even leaving our app at ES6 with browserlist isn't enough for this esoteric issue with mapbox and webworkers. This is what worked for me. 
