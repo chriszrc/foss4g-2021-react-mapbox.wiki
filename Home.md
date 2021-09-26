@@ -5,7 +5,8 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 1. Setup create react app blank project - add link
     ```
     cd foss4g-2021-react-mapbox
-    npx create-react-app . --template typescript
+    #NOTE you could use a "." to build in the current folder, but we actually will need this to be in it's own project folder
+    npx create-react-app deck-layers-map --template typescript
     ```
 1. Add the dependency for react-map-gl - add link
     ```
