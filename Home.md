@@ -57,4 +57,10 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 
     https://github.com/danmarshall/deckgl-typings
 
+
+# Moving components to a reusable library
+1. Everything we've done up until now is just fine for this project, but if you wanted to use any of the components we've created in another react app, you'd have to copy and paste those files into the new project. That defeats a lot of the point for component driven design. If you're building a lot of maps, you want one set of reusable peices, and if you update them, you at least want the option to update multile projects as well. 
+
+2. Unfortunately, out of the big three (angular, react, vue), react is the only project without a standardized cli that is capable of scaffolding a new react library project. Which is really disappointing, and I think we should all be making noise about this. So, this will involve a bit more manual setup that our initial project, but it's still worth it. 
+
 1. 
