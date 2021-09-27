@@ -83,3 +83,6 @@ Welcome to the foss4g-2021-react-mapbox wiki!
     * `npm install --save-dev nodemon`
     * `npm install --save-dev copyfiles`
     * Then add build scripts and combine them to run whenever nodemon detects changes  
+
+#Typescript
+1. We're going to see where typescript helps us all over the app, but an easy place to show it would be added props to a component, but failing to supply the React.FC<generic> definition, since otherwise props.* is an error, because we don't actually know what we're getting
