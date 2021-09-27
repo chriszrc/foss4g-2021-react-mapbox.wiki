@@ -64,4 +64,6 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 
 2. Unfortunately, out of the big three (angular, react, vue), react is the only project without a standardized cli that is capable of scaffolding a new react library project. Which is really disappointing, and I think we should all be making noise about this. So, this will involve a bit more manual setup that our initial project, but it's still worth it. 
 
-1. 
+1. Steps
+    * `npx create-react-app rmg-component-lib --template typescript`
+    * dfd
