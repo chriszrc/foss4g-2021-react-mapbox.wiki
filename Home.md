@@ -66,4 +66,11 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 
 1. Steps
     * `mkdir rmg-component-lib && cd rmg-component-lib`
-    * dfd
+    * `npm init`
+    * `npm i -D typescript`
+    * `touch tsconfig.json` - and add tsconfig contents
+    * Add peer dependencies
+    * `npm i -D react-dom react @types/react-dom @types/react`
+    * `npm link ../deck-layers-map/node_modules/react`
+    * `npm init`
+    * `npm init`
