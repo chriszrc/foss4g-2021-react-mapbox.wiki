@@ -74,3 +74,8 @@ Welcome to the foss4g-2021-react-mapbox wiki!
     * `npm link ../deck-layers-map/node_modules/react`
     * `npm init`
     * `npm init`
+
+1. Now let's add material ui, since it's an easy place to start for building apps
+    * npm i -D @mui/material @emotion/react @emotion/styled
+    * npm install -D @mui/icons-material
+    
