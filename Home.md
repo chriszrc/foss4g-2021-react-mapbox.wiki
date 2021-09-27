@@ -86,3 +86,5 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 
 #Typescript
 1. We're going to see where typescript helps us all over the app, but an easy place to show it would be added props to a component, but failing to supply the React.FC<generic> definition, since otherwise props.* is an error, because we don't actually know what we're getting
+
+1.Here's another good one, using useState but forgot to destructure? That'll throw a nice error to remind you of what you did wrong.  
