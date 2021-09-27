@@ -78,4 +78,4 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 1. Now let's add material ui, since it's an easy place to start for building apps
     * npm i -D @mui/material @emotion/react @emotion/styled
     * npm install -D @mui/icons-material
-    
+    * We can look for a component at material-ui, like the drawer, and first just open the codesandbox and see if we can easily adapt it for our needs, and it looks like it can. We can move the button to the main section, get rid of the top header, and we can customize the component to accept the content for the "Main" area through transclusion (angular word, but basically using composition of components).     
