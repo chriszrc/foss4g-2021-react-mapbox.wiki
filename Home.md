@@ -5,10 +5,10 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 1. Setup create react app blank project - https://create-react-app.dev/
     ```
     cd foss4g-2021-react-mapbox
-    #NOTE you could use a "." to build in the current folder, but we actually will need this to be in it's own project folder
+    #NOTE you could use a "." to build in the current folder, but we actually will need this to be in it's own project folder, so that we can add a separate library folder, and component playground
     npx create-react-app deck-layers-map --template typescript
     ```
-1. Add the dependency for react-map-gl - add link
+1. Add the dependency for react-map-gl - https://visgl.github.io/react-map-gl/
     ```
     npm install react-map-gl
     ```
@@ -20,13 +20,17 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 1. 
     In general, it's a good idea to not name your components with the same name as built in classes in Javascript, so typically you should avoid naming things "Map", "Set", "Array", "WeakMap", "Date" etc. - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects, it will give you odd errors, and will make it so you have to alias your classes if you want to also use those things in your app. 
 
-1. Then we want to be using the open source fork of mapbox, so follow the instructions here https://visgl.github.io/react-map-gl/docs/get-started/get-started and install:
+1. Then we want to be using the open source fork of mapbox, so follow the instructions here: https://visgl.github.io/react-map-gl/docs/get-started/get-started and install:
     ```
     npm i maplibre-gl
     ```
-    Note that i is just short for install, and if you ever used --save or -S in the past, you don't need that any longer since it's automatic. You do still need --save-dev or -D for dev dependencies. 
+    Note that "i" is just short for install, and if you ever used --save or -S in the past, you don't need that any longer since it's automatic. You do still need --save-dev or -D for dev dependencies. 
     For maplibre, we mainly need to follow those instructions, but unfortunately they aren't complete. The css import from mapbox has been renamed, so we have to use the new name not the old one, because the filename itself has changed. There is also an issue with mapbox/maplibre and transpilation which they note here:
-    ---link----
+
+https://docs.mapbox.com/mapbox-gl-js/guides/migrate-to-v2/#transpiling
+or
+https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-gl-js
+
     Annoyingly, those exact instructions didn't work for me. When using react, angular, vue, the clis are also using webpack under the hood, and one thing webpack does is transpilation (es6 - es5). However, even leaving our app at ES6 with browserlist isn't enough for this esoteric issue with mapbox and webworkers. This is what worked for me. 
 
 1. Except that the very next step is add a one liner to your webpack config. Unfortunately, unless you want to add craco (which is totally fine), there's no way to configure apps created by created-react-app without "ejecting". Ejecting just lifts the covers from your eyes, and all the complexity of properly building, bundling, testing, etc is revealed. [HERE SHOW PICTURE OF JS ENGINEERS CONFIGURING WEBPACK]. Ejecting isn't so bad though, especially for a smaller project that you might not ever really need to upgrade to all the latest and greatest features and depenendencies automatically. Plus, we will building most of this app not using create-react-app, so the code within this project will be minimal. 
