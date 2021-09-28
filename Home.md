@@ -97,6 +97,31 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     * https://mui.com/components/checkboxes/#formgroup
 1. 
 
+## Ok, now make it lit - Web Components
+1. Have you ever been working on a webpage, adding `<img>` or `<video>` tags, and thinking, why can't a just a `<mapbox-map>` tag? It would "just work", be configurable with attributes just like `<img src="">`, accept styles, classes, etc. Well, that's what web-components are. And it's also what Angular, React and Vue have been emulating for all these years. And now, finally, we're starting to see libraries of these components, so you don't need to be a JS wizard to add a map to a webpage:
+
+https://www.webcomponents.org/
+
+That's exactly what we can start doing:
+
+https://www.webcomponents.org/element/PolymerVis/mapbox-gl
+
+(and show the latter working in our playground app?). We have this basic LayersDrawer now, but what if we want other people to use it? Or use it another app that's not using React? Now we can. 
+
+1. The bad news - The bad news is that React has the least in-built support for publishing web-components. If you feel moved, you should definitely voice your support for better web-component integration here:
+
+===link===
+
+In the meantime, we have to do a little manual work to mount our React component in a basic web component template. 
+
+1. Steps:
+    *
+    *
+    *
+    *
+    *
+
+
 ## Typescript
 1. We're going to see where typescript helps us all over the app, but an easy place to show it would be added props to a component, but failing to supply the React.FC<generic> definition, since otherwise props.* is an error, because we don't actually know what we're getting
 
