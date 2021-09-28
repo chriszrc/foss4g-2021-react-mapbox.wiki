@@ -2,7 +2,7 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 
 ## What we're going to build:
 * Finished product
-* Note that we're using mapbox, because we love the support for fancy vector tile layers, which can be either uploaded to mapbox for hosting, or created right out of postgres, like this map we're working on here ( show tab with app ), you'd probably not get away with loading a world country layer this detailed as pure geojson. But the focus of this talk is on architecting apps in general, specifically, using the microfrontend approach that was pioneered by angular, and popularized by react and vue, in which as much as possible, each feature/responsibility on the site is broken off into it's own component. 
+* Note that we're using mapbox, because we love the support for fancy vector tile layers, which can be either uploaded to mapbox for hosting, or created right out of postgres, like this map we're working on here ( show tab with app with header removed ), you'd probably not get away with loading a world country layer this detailed as pure geojson. But the focus of this talk is on architecting apps in general, specifically, using the microfrontend approach that was pioneered by angular, and popularized by react and vue, in which as much as possible, each feature/responsibility on the site is broken off into it's own component. 
 
 ## Setup
 1. Git clone the blank repo
