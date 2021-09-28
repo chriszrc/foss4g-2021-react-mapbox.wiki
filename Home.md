@@ -1,6 +1,6 @@
 Welcome to the foss4g-2021-react-mapbox wiki!
 
-## What we're going to build:
+## What we're going to build:f
 * Finished product. I'm using deck.gl here mainly because it's just so easy to add interesting map visualizations, especially once you're already using react-map-gl, the react component library from Uber for mapbox. The custom reusable components we're going to add here are the home button to refocus the map, and a layer drawer for show/hiding layers, adding layer legends, etc. Two things that I've added to more maps than I can count. 
 * Note that we're using mapbox (technically maplibre), because we love the support for fancy vector tile layers, which can be either uploaded to mapbox for hosting, or created right out of postgres. For instance, here's a map we're working on ( show tab with app (without url) with header removed and switched to subnational), you'd probably not get away with loading a hi-res, detailed world country layer with all the subregions as pure geojson. But the focus of this talk is on architecting apps in general, specifically, using the microfrontend approach that was pioneered by angular, and popularized by react and vue, in which as much as possible, each feature/responsibility on the site is broken off into it's own component. In this example, we can see other reusable components you might want to develop for you map libraries, like a geocoder control, floating map window, button layer toggles, the list is endless-
 
@@ -119,12 +119,16 @@ I would check out Lit Elements if you're interested in web-components, probably 
 But in general, this is built in native browser technology, so we can just head over to our trusty documentation from Mozilla:
 https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements
 
+Or Google also has a decent guide:
+https://developers.google.com/web/fundamentals/web-components/customelements
+
+
 1. Steps:
     * We could read through all the Mozilla docs, or we could start with an example to copy
     * https://gilfink.medium.com/wrapping-react-components-inside-custom-elements-97431d1155bd
     * If we go through this article, we can see it's not much to add or learn, basically just mounting our component into an HTML element we create, and hooking up communication from the web-components parameters to the react components "props"
-    *
-    *
+    * Note that we're not even going to use typescript for this example, but converting the TS to JS is as simple as could be, just remove some of the typings. 
+    * 
 
 
 ## Typescript
