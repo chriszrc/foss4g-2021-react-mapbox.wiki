@@ -114,6 +114,11 @@ https://www.webcomponents.org/element/PolymerVis/mapbox-gl
 
 In the meantime, we have to do a little manual work to mount our React component in a basic web component template. 
 
+1. It should be as easy as this - https://github.com/bitovi/react-to-webcomponent. - But we're not there yet :(
+I would check out Lit Elements if you're interested in web-components, probably one of the more popular libraries that abstracts away some of the work - https://lit.dev/
+But in general, this is built in native browser technology, so we can just head over to our trusty documentation from Mozilla:
+https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements
+
 1. Steps:
     *
     *
