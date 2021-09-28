@@ -1,8 +1,8 @@
 Welcome to the foss4g-2021-react-mapbox wiki!
 
 ## What we're going to build:
-* Finished product
-* Note that we're using mapbox, because we love the support for fancy vector tile layers, which can be either uploaded to mapbox for hosting, or created right out of postgres, like this map we're working on here ( show tab with app with header removed ), you'd probably not get away with loading a world country layer this detailed as pure geojson. But the focus of this talk is on architecting apps in general, specifically, using the microfrontend approach that was pioneered by angular, and popularized by react and vue, in which as much as possible, each feature/responsibility on the site is broken off into it's own component. 
+* Finished product. I'm using deck.gl here mainly because it's just so easy to add interesting map visualizations, especially once you're already using react-map-gl, the react component library from Uber for mapbox. The custom reusable components we're going to add here are the home button to refocus the map, and a layer drawer for show/hiding layers, adding layer legends, etc. Two things that I've added to more maps than I can count. 
+* Note that we're using mapbox (technically maplibre), because we love the support for fancy vector tile layers, which can be either uploaded to mapbox for hosting, or created right out of postgres. For instance, here's a map we're working on ( show tab with app with header removed and switched to subnational), you'd probably not get away with loading a hi-res, detailed world country layer with all the subregions as pure geojson. But the focus of this talk is on architecting apps in general, specifically, using the microfrontend approach that was pioneered by angular, and popularized by react and vue, in which as much as possible, each feature/responsibility on the site is broken off into it's own component. In this example, we can see other reusable components you might want to develop for you map libraries, like a geocoder control, floating map window, button layer toggles, the list is endless-
 
 ## Setup
 1. Git clone the blank repo
