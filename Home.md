@@ -2,7 +2,7 @@ Welcome to the foss4g-2021-react-mapbox wiki!
 
 ## Setup
 1. Git clone the blank repo
-1. Setup create react app blank project - add link
+1. Setup create react app blank project - https://create-react-app.dev/
     ```
     cd foss4g-2021-react-mapbox
     #NOTE you could use a "." to build in the current folder, but we actually will need this to be in it's own project folder
