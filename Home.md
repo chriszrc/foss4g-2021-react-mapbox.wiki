@@ -66,7 +66,7 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     ```
     npx -p @storybook/cli sb init
     ```
-1. Build out the home component
+1. Build out the home component, start the storybook script, show the components in isolation. TODO show the actions working
 
 
 # Creating a side panel component with data layers
