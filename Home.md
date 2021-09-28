@@ -1,5 +1,9 @@
 Welcome to the foss4g-2021-react-mapbox wiki!
 
+## What we're going to build:
+* Finished product
+* Note that we're using mapbox, because we love the support for fancy vector tile layers, which can be either uploaded to mapbox for hosting, or created right out of postgres, like this map we're working on here ( show tab with app ), you'd probably not get away with loading a world country layer this detailed as pure geojson. But the focus of this talk is on architecting apps in general, specifically, using the microfrontend approach that was pioneered by angular, and popularized by react and vue, in which as much as possible, each feature/responsibility on the site is broken off into it's own component. 
+
 ## Setup
 1. Git clone the blank repo
 1. Setup create react app blank project - https://create-react-app.dev/
@@ -31,9 +35,11 @@ https://docs.mapbox.com/mapbox-gl-js/guides/migrate-to-v2/#transpiling
 or
 https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-gl-js
 
+# TODO try out the !mapbox way
+
     Annoyingly, those exact instructions didn't work for me. When using react, angular, vue, the clis are also using webpack under the hood, and one thing webpack does is transpilation (es6 - es5). However, even leaving our app at ES6 with browserlist isn't enough for this esoteric issue with mapbox and webworkers. This is what worked for me. 
 
-1. Except that the very next step is add a one liner to your webpack config. Unfortunately, unless you want to add craco (which is totally fine), there's no way to configure apps created by created-react-app without "ejecting". Ejecting just lifts the covers from your eyes, and all the complexity of properly building, bundling, testing, etc is revealed. [HERE SHOW PICTURE OF JS ENGINEERS CONFIGURING WEBPACK]. Ejecting isn't so bad though, especially for a smaller project that you might not ever really need to upgrade to all the latest and greatest features and depenendencies automatically. Plus, we will building most of this app not using create-react-app, so the code within this project will be minimal. 
+1. Except that the very next step is add a one liner to your webpack config. Unfortunately, unless you want to add craco (which is totally fine - (https://github.com/gsoft-inc/craco)), there's no way to configure apps created by created-react-app without "ejecting". Ejecting just lifts the covers from your eyes, and all the complexity of properly building, bundling, testing, etc is revealed. [HERE SHOW PICTURE OF JS ENGINEERS CONFIGURING WEBPACK]. Ejecting isn't so bad though, especially for a smaller project that you might not ever really need to upgrade to all the latest and greatest features and depenendencies automatically. Plus, we will building most of this app not using create-react-app, so the code within this project will be minimal. 
 
 1. With the basics working, it's time to move our project to codesandbox.io, along with stackblitz and a few others, these online IDEs are really useful and learning to use them is a good idea, because if you ever run into problems with your app, your chances are a 1000x better that someone will actually help or diagnose the problem for you on stackoverflow or even in github (if it's really a bug in the js libraries). They remove the issue of "it only does/doesn't work on my machine".
 
