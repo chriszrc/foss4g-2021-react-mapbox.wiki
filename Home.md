@@ -160,7 +160,7 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
 
 
 ## Web Components
-1. Have you ever been working on a webpage, adding `<img>` or `<video>` tags, and thinking, why can't a just a `<mapbox-map>` tag? It would "just work", be configurable with attributes just like `<img src="">`, accept styles, classes, etc. Well, that's what web-components are. And it's also what Angular, React and Vue have been emulating for all these years. And now, finally, we're starting to see libraries of these components, so you don't need to be a JS wizard to add a map to a webpage:
+1. Have you ever been working on a webpage, adding `<img>` or `<video>` tags, and thinking, why can't a just a `<mapbox-map>` tag? It would "just work", be configurable with attributes just like `<img src="">`, you wouldn't need to know any javascript, it would accept styles, classes, etc. Well, that's what web-components are. And it's also what Angular, React and Vue have been emulating for all these years. And now, finally, we're starting to see libraries of these components, so you don't need to be a JS wizard to add a map to a webpage:
 
 https://www.webcomponents.org/
 
@@ -168,11 +168,11 @@ That's exactly what we can start doing:
 
 https://www.webcomponents.org/element/PolymerVis/mapbox-gl
 
-(and show the latter working in our playground app?). We have this basic LayersDrawer now, but what if we want other people to use it? Or use it another app that's not using React? Now we can. 
+(and I would show this working, but it needs yarn and bower away, I ran out of time). We have this basic LayersDrawer now, but what if we want other people to use it? Or use it another app that's not using React? Now we can. 
 
-1. The bad news - The bad news is that React has the least in-built support for publishing web-components. If you feel moved, you should definitely voice your support for better web-component integration here:
+1. The bad news - The bad news is that React has the least built-in support for publishing web-components. And I actually ran into some issues compiling css styles from the material-ui library and have it work with the shadowdom. If you feel moved, you should definitely voice your support for better web-component integration here:
 
-===link===
+https://github.com/facebook/create-react-app
 
 In the meantime, we have to do a little manual work to mount our React component in a basic web component template. 
 
@@ -192,12 +192,13 @@ https://developers.google.com/web/fundamentals/web-components/customelements
     * Note that we're not even going to use typescript for this example, but converting the TS to JS is as simple as could be, just remove some of the typings. 
     * 
 1. Testing the web-component in plain js app with Parcel
-    *
-    *
-    *
+    * https://github.com/h5bp/create-html5-boilerplate
+    * npx create-html5-boilerplate new-site
+    * 
     *
     *
 
+1. Run through the file, how react is mounted when adding component, or when attributes change. Finally, we register the component using just regular javascript. Now we can add `layer-drawer` to our index.html page, it will output our component. Since the contents of the component are defined only by the props, anyone could come along and use this with their own layers, using the eventing system to listen for layer changes, and not have to learn about react at all. 
 
 ## Typescript
 1. We're going to see where typescript helps us all over the app, but an easy place to show it would be added props to a component, but failing to supply the React.FC<generic> definition, since otherwise props.* is an error, because we don't actually know what we're getting
