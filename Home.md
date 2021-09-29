@@ -194,11 +194,12 @@ https://developers.google.com/web/fundamentals/web-components/customelements
 1. Testing the web-component in plain js app with Parcel
     * https://github.com/h5bp/create-html5-boilerplate
     * npx create-html5-boilerplate new-site
-    * 
-    *
-    *
+    * npm i rmg-component-lib
+    * #Note that because we didn't do any fancy bundling, we still need to install the dev dependencies as well
+    * #Add our component definition to main.js, add the element to the index.html page
+    * npm start
 
-1. Run through the file, how react is mounted when adding component, or when attributes change. Finally, we register the component using just regular javascript. Now we can add `layer-drawer` to our index.html page, it will output our component. Since the contents of the component are defined only by the props, anyone could come along and use this with their own layers, using the eventing system to listen for layer changes, and not have to learn about react at all. 
+1. Run through the file, how react is mounted when adding component, or when attributes change. Finally, we register the component using just regular javascript. Now we can add `layer-drawer` to our index.html page, it will output our component. Since the contents of the component are defined only by the props, anyone could come along and use this with their own layers, using the eventing system to listen for layer changes, and not have to learn about react at all. The layer-drawer is also implemented with a slot, so we can do the normal composition of components that we're used to in html. 
 
 ## Typescript
 1. We're going to see where typescript helps us all over the app, but an easy place to show it would be added props to a component, but failing to supply the React.FC<generic> definition, since otherwise props.* is an error, because we don't actually know what we're getting
