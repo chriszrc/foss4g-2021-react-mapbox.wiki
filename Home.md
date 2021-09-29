@@ -83,6 +83,7 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     ```
     npm install deck.gl
     npm i -D @danmarshall/deckgl-typings
+    #AND add the deckgl.d.ts typings to the /src folder
     ```
 
 1. As our first foray into components, we could customize the navigation control, and add a custom buttom for resetting the viewport. At this point, to really make have our micro-frontend component driven design shine, we're actually going to create a whole different project, that will serve purely as a library for our components. 
