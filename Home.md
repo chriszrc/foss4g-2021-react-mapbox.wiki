@@ -153,6 +153,11 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     npm i rmg-component-lib
     npm i #All the peer dependencies
     ```
+1. Have a quick look at storybook as well
+    ```
+    npm run storybook
+    ```
+
 
 ## Web Components
 1. Have you ever been working on a webpage, adding `<img>` or `<video>` tags, and thinking, why can't a just a `<mapbox-map>` tag? It would "just work", be configurable with attributes just like `<img src="">`, accept styles, classes, etc. Well, that's what web-components are. And it's also what Angular, React and Vue have been emulating for all these years. And now, finally, we're starting to see libraries of these components, so you don't need to be a JS wizard to add a map to a webpage:
@@ -186,6 +191,12 @@ https://developers.google.com/web/fundamentals/web-components/customelements
     * If we go through this article, we can see it's not much to add or learn, basically just mounting our component into an HTML element we create, and hooking up communication from the web-components parameters to the react components "props"
     * Note that we're not even going to use typescript for this example, but converting the TS to JS is as simple as could be, just remove some of the typings. 
     * 
+1. Testing the web-component in plain js app with Parcel
+    *
+    *
+    *
+    *
+    *
 
 
 ## Typescript
