@@ -143,7 +143,14 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     * Then add build scripts and combine them to run whenever nodemon detects changes  
 1. For our layer panel, we can use the example here to power a basic form selection:
     * https://mui.com/components/checkboxes/#formgroup
-1. 
+1. We can then publish the package to NPM:
+    ```
+    npm login
+    npm publish
+    #In other projects you'd
+    npm i rmg-component-lib
+    npm i #All the peer dependencies
+    ```
 
 ## Ok, now make it lit - Web Components
 1. Have you ever been working on a webpage, adding `<img>` or `<video>` tags, and thinking, why can't a just a `<mapbox-map>` tag? It would "just work", be configurable with attributes just like `<img src="">`, accept styles, classes, etc. Well, that's what web-components are. And it's also what Angular, React and Vue have been emulating for all these years. And now, finally, we're starting to see libraries of these components, so you don't need to be a JS wizard to add a map to a webpage:
