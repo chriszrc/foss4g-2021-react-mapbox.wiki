@@ -70,6 +70,7 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     npx -p @storybook/cli sb init
     ```
 1. Build out the home component, start the storybook script, show the components in isolation. TODO show the actions working
+1. The important things to note here is that the component is essentially a pure function, one in which the results or output is reliably defined by its inputs. The output is also lifted up out of the component, so that it can be orchestrated by the parent component. 
 
 
 # Creating a side panel component with data layers
