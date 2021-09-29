@@ -49,6 +49,7 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     ...
     ignore: ["./node_modules"],
     ```
+1. Copy the starter map code from react-map-gl, the first thing we'll need to do is add some typings. There's no great way to find the ViewportProps, normally we should have been able to 12 from the "onViewportChange" prop, and find the type of function and arguments its expecting. 
 
 1. And bonus, the first thing we see is that the compass control icon is missing. If you want a more seamless development experience, you should probably stick with mapbox proper, but we're at FOSS4G, so we are going to trudge forward and find the fix, and while we're at it, we can comment on the issue in the repo, with a codesandbox example and explanation for a fix. If we were really adventurous, we could make a PR, but this is probably enough for now, lol:
     ```
