@@ -1,7 +1,7 @@
 Welcome to the foss4g-2021-react-mapbox wiki!
 
 ## What we're going to build
-* Finished product. I'm using deck.gl here mainly because it's just so easy to add interesting map visualizations, especially once you're already using react-map-gl, the react component library from Uber for mapbox. The custom reusable components we're going to add here are the home button to refocus the map, and a layer drawer for show/hiding layers, adding layer legends, etc. Two things that I've added to more maps than I can count. 
+* Before I get to far into things, if you're trying to decide what talk to go to today, here's what we're building, here's more of similar, here's the kind of coding we're doing. I'm using deck.gl here mainly because it's just so easy to add interesting map visualizations, especially once you're already using react-map-gl, the react component library from Uber for mapbox, although we're also use the maplibre open source fork. The custom reusable components we're going to add here are the home button to refocus the map, and a layer drawer for show/hiding layers, adding layer legends, etc. Two things that I've added to more maps than I can count. 
 * Note that we're using mapbox (technically maplibre), because we love the support for fancy vector tile layers, which can be either uploaded to mapbox for hosting, or created right out of postgres. For instance, here's a map we're working on ( show tab with app (without url) with header removed and switched to subnational), you'd probably not get away with loading a hi-res, detailed world country layer with all the subregions as pure geojson. But the focus of this talk is on architecting apps in general, specifically, using the microfrontend approach that was pioneered by angular, and popularized by react and vue, in which as much as possible, each feature/responsibility on the site is broken off into it's own component. In this example, we can see other reusable components you might want to develop for you map libraries, like a geocoder control, floating map window, button layer toggles, the list is endless-
 
 ## Setup
@@ -50,6 +50,8 @@ https://docs.mapbox.com/help/tutorials/use-mapbox-gl-js-with-react/#add-mapbox-g
     ignore: ["./node_modules"],
     ```
 1. Copy the starter map code from react-map-gl, the first thing we'll need to do is add some typings. There's no great way to find the ViewportProps, normally we should have been able to 12 from the "onViewportChange" prop, and find the type of function and arguments its expecting. 
+
+1. Then we'll add some layers (REMEMBER DIRECTLY IN THE BackdropMap component for the moment!!!) so we have something to look at, deck makes this really easy. Here I'm just visualizing some of the other sample datasets they have in their repo, but you can see the format for the data on the deck documentation pages for the different layer types. 
 
 1. And bonus, the first thing we see is that the compass control icon is missing. If you want a more seamless development experience, you should probably stick with mapbox proper, but we're at FOSS4G, so we are going to trudge forward and find the fix, and while we're at it, we can comment on the issue in the repo, with a codesandbox example and explanation for a fix. If we were really adventurous, we could make a PR, but this is probably enough for now, lol:
     ```
